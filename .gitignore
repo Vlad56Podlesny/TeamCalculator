@@ -1,0 +1,10 @@
+# CLion / C++
+cmake-build-debug/
+.idea/
+
+# Mac
+.DS_Store
+
+# Build files
+*.o
+*.exe
